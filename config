@@ -19,7 +19,6 @@
 # ==========================
 # # The config file consists of simple key-value pairs,
 # # separated by equals signs.
-# font-family = Iosevka
 # window-padding-x = 2
 #
 # # Spacing around the equals sign does not matter.
@@ -42,6 +41,15 @@
 # # Just for example:
 # resize-overlay-duration = 4s 200ms
 
+# Reload config
+# ctrl+shift+,
+
+# Font
+font-family = FiraCode Nerd Font
+
+# Theme
+theme = "Monokai Soda"
+
 # Custom keybindings
 keybind = ctrl+alt+l=new_split:down
 keybind = ctrl+alt+r=new_split:right
@@ -52,3 +60,9 @@ keybind = ctrl+j=previous_tab
 
 # Cursor style
 cursor-style = block
+
+# UI 
+gtk-titlebar = false
+gtk-tabs-location = hidden
+# Mouse scroll zoom
+# mourse-scroll-multiplier = 1
